@@ -1,0 +1,82 @@
+/* General Reset */
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    margin: 0; 
+    background: #0f172a; 
+    color: white; 
+    line-height: 1.6; 
+}
+
+/* Navigation Bar */
+nav { 
+    display: flex; 
+    justify-content: space-between; 
+    padding: 20px 50px; 
+    background: #1e293b; 
+    align-items: center; 
+}
+nav ul { display: flex; list-style: none; }
+nav ul li { margin-left: 20px; }
+nav a { color: white; text-decoration: none; font-weight: bold; }
+nav a:hover { color: #38bdf8; }
+
+/* Hero Section */
+.hero { 
+    text-align: center; 
+    padding: 80px 20px; 
+}
+.hero h2 { font-size: 3rem; color: #38bdf8; margin-bottom: 10px; }
+
+/* Profile Image Styling */
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* Makes the image circular */
+    object-fit: cover;
+    margin-bottom: 20px;
+    border: 3px solid #38bdf8;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.btn { 
+    display: inline-block; 
+    padding: 12px 25px; 
+    background: #38bdf8; 
+    color: #0f172a; 
+    text-decoration: none; 
+    border-radius: 5px; 
+    margin-top: 20px; 
+    font-weight: bold;
+}
+.btn:hover { background: #0ea5e9; color: white; }
+
+/* Projects Section */
+#projects { padding: 50px; }
+h2 { text-align: center; font-size: 2.5rem; margin-bottom: 40px; }
+.project-grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 30px; 
+}
+.card { 
+    background: #1e293b; 
+    padding: 30px; 
+    border-radius: 10px; 
+    transition: 0.3s; 
+    text-align: center; 
+}
+.card:hover { transform: translateY(-10px); background: #334155; }
+
+/* Skills Section */
+#skills { padding: 50px; text-align: center; }
+.skill-list span { 
+    background: #334155; 
+    padding: 10px 20px; 
+    margin: 5px; 
+    border-radius: 20px; 
+    display: inline-block; 
+    border: 1px solid #475569;
+}
+
+/* Contact Section */
+#contact { padding: 50px; text-align: center; background: #1e293b; }
